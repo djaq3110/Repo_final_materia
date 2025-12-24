@@ -19,17 +19,25 @@ export default function TabLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Home',
+          title: 'Clima HOY',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
         }}
       />
       <Tabs.Screen
         name="explore"
         options={{
-          title: 'Explore',
+          title: 'Proximos Dias',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
         }}
       />
+      <Tabs.Screen
+        name="pag_tres"
+        options={{
+          title: 'Clima por Ciudad',
+          tabBarIcon: ({ color }) => (<IconSymbol size={28} name="chevron.left.forwardslash.chevron.right" color={color} />),
+        }}
+      />
+      
     </Tabs>
   );
 }
